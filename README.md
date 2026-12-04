@@ -54,11 +54,6 @@ My experience spans several tools and technologies across programming, data anal
   <a href="https://www.notion.so/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" alt="Profile views" />
-</p>
-
-
 I'm always interested in exchanging ideas, discussing engineering challenges, and exploring opportunities related to energy technologies.
 
 ---
