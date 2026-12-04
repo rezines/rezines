@@ -3,7 +3,7 @@
 I'm an Electrical Engineer with a background in **Green Energy Technologies**, currently pursuing a PhD focused on **diagnosis and ageing prediction of electrolyzers**.
 
 I'm interested in bridging the gap between **engineering, energy systems, and data science**, by exploring data-driven approaches for monitoring and optimizing energy conversion systems.
-- **Research Interests:** Hydrogen technologies, system reliability, predictive maintenance, and hybrid physical–data-driven modelling.
+**Research Interests:** Hydrogen technologies, system reliability, predictive maintenance, and hybrid physical–data-driven modelling.
 
 ### 🐺 A Little More About Me
 
@@ -12,11 +12,9 @@ I'm interested in bridging the gap between **engineering, energy systems, and da
 - 🧩 I like challenging problems, learning new things, and figuring out how things work.
 - ♟️ I'm into writing (but not so much reading), running, and sleeping. Just not simultaneously!
 
-### 🛠️ Technical Toolbox
+### 🛠️ Languages & Tools
 
 My experience spans several tools and technologies across programming, data analysis, engineering, and design. Some are part of my current workflow, while others come from previous projects and experiences.
-
-### 🛠️ Languages & Tools
 
 **Data Science & Machine Learning**
 <p align="left">
