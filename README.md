@@ -1,17 +1,91 @@
 # Helloo, I'm Ines!
-👩🏼‍🎓 Hydrogen Technology & Electrical-Engineer <br>💼 Working on applying machine learning to energy data analysis and optimization<br>🌱 Currently studying to earn a Machine Learning Scientist Certification in Python<br>💻 Actively participating in hackathons focused on AI, ML & DL<br>🎨 Graphic designer & Video Editor
 
+### Electrical Engineer | Hydrogen Technologies | Data Science & Machine Learning
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Nesnoussa&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
+I'm an Electrical Engineer with a background in **Green Energy Technologies**, currently pursuing a PhD focused on **diagnosis and hybrid-model-based ageing prediction of AEM electrolyzers**.
 
-
-
-![](https://github-profile-trophy.vercel.app/?username=Nesnoussa&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I'm interested in bridging the gap between **engineering, energy systems, and data science** — turning real-world data into meaningful insights to better understand, monitor, and optimize complex systems.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Nesnoussa&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🔬 What I'm Working On
+
+- **Research:** Ageing diagnosis and prediction of Anion Exchange Membrane Water Electrolyzers (AEMWE).
+- **Data Science:** Applying machine learning and deep learning to energy-system data.
+- **Performance Analysis:** Exploring data-driven approaches for monitoring and optimizing energy conversion systems.
+- **Research Interests:** Hydrogen technologies, system reliability, predictive maintenance, and hybrid physical–data-driven modelling.
+
+## 🧭 A Little More About Me
+
+- 🎓 State Engineer in Electrical Engineering, specialized in Green Energy Technologies.
+- 🔭 Currently navigating the intersection of hydrogen technologies and intelligent data analysis.
+- 🧩 I enjoy tackling challenging problems, learning new things, and figuring out how things work.
+- 🏃 Running, ✍️ writing, and 😴 sleeping — just not simultaneously!
+
+## 🛠️ Technical Toolbox
+
+My experience spans several tools and technologies across programming, data analysis, engineering, and design. Some are part of my current workflow, while others come from previous projects and experiences.
+
+**Programming & Data Analysis**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,matlab,mysql" />
+</p>
+
+**Data Science & Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pandas,sklearn,tensorflow" />
+</p>
+
+**Development & Other Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,nodejs,photoshop,ai" />
+</p>
+
+**Additional libraries:** Seaborn and other Python data visualization tools.
+
+## 🚀 Featured Projects
+
+A selection of projects showcasing my work in engineering, programming, and data analysis.
+
+<!-- Replace the placeholders below with your actual repositories -->
+
+| Project | Description |
+|---|---|
+| 🔋 **Project 1** | Data analysis and performance monitoring of energy systems. |
+| 🤖 **Project 2** | Machine learning applications and predictive modelling. |
+| ⚡ **Project 3** | Engineering, simulation, or renewable energy project. |
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" alt="Profile views" />
+</p>
+
+## 🤝 Let's Connect!
+
+I'm always interested in exchanging ideas, discussing engineering challenges, and exploring opportunities related to energy technologies and data science.
+
+- 💼 LinkedIn: [Your LinkedIn](YOUR_LINKEDIN_URL)
+- 📧 Email: [Your email](mailto:YOUR_EMAIL)
+
+---
+
+<p align="center">
+  <i>"Curiosity drives exploration. Challenges drive progress."</i>
+</p>
